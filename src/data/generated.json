@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-03T11:54:01.990Z",
+  "checkedAt": "2026-12-03T17:35:16.465Z",
   "games": {
     "2048": {
       "officialUrl": "https://play2048.co/",
@@ -1176,124 +1176,112 @@
   ],
   "steamDeals": [
     {
-      "title": "Warhammer 40,000: Dawn of War IV Commander Edition",
-      "price": "-10%",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/1624417/",
-      "list": "free",
-      "image": "/assets/downloads/steam/1624417.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1624417/29c373e1dcc0ec591418f6c1cfad12626da6bfcb/header_ratio.jpg?t=1796036390",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-02T14:21:11.886Z"
-    },
-    {
-      "title": "Steam Frame",
-      "price": "$1059.00",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/4165890/",
-      "list": "free",
-      "image": "/assets/downloads/steam/4165890.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4165890/866449b5fb3696b4c869e954c1e98d1e19df0721/header.jpg?t=1793923703",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-02T14:21:11.886Z"
-    },
-    {
-      "title": "Steam Frame",
-      "price": "$1059.00",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/4165890/",
-      "list": "free",
-      "image": "/assets/downloads/steam/4165890.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4165890/866449b5fb3696b4c869e954c1e98d1e19df0721/header.jpg?t=1793923703",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-02T14:21:11.886Z"
-    },
-    {
-      "title": "Steam Machine",
-      "price": "$1049.00",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/4165910/",
-      "list": "free",
-      "image": "/assets/downloads/steam/4165910.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4165910/6e3f2fedcd1e7faa80fe3b5c349a62a73dde5d10/header.jpg?t=1794365408",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-02T14:21:11.886Z"
-    },
-    {
-      "title": "Steam Machine",
-      "price": "$1049.00",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/4165910/",
-      "list": "free",
-      "image": "/assets/downloads/steam/4165910.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4165910/6e3f2fedcd1e7faa80fe3b5c349a62a73dde5d10/header.jpg?t=1794365408",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-02T14:21:11.886Z"
-    },
-    {
       "title": "Warhammer 40,000: Dawn of War IV",
-      "price": "-10%",
+      "price": "$59.99",
       "rating": "Steam listing",
       "url": "https://store.steampowered.com/app/2272360/",
       "list": "free",
       "image": "/assets/downloads/steam/2272360.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796146711",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796317720",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-02T14:21:11.886Z"
+      "checkedAt": "2026-12-03T17:35:16.465Z"
     },
     {
-      "title": "Steam Deck",
-      "price": "$399.00",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/1675200/",
-      "list": "free",
-      "image": "/assets/downloads/steam/1675200.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675200/4c51ecfd17183d45c466ad78f5fdb92920e6224d/header.jpg?t=1781214136",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-02T14:21:11.886Z"
-    },
-    {
-      "title": "Steam Deck",
-      "price": "$399.00",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/1675200/",
-      "list": "free",
-      "image": "/assets/downloads/steam/1675200.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675200/4c51ecfd17183d45c466ad78f5fdb92920e6224d/header.jpg?t=1781214136",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-02T14:21:11.886Z"
-    },
-    {
-      "title": "Warhammer 40,000: Dawn of War IV Commander Edition",
+      "title": "HUNGER",
       "price": "-10%",
       "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/1624417/",
-      "list": "deals",
-      "image": "/assets/downloads/steam/1624417.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1624417/29c373e1dcc0ec591418f6c1cfad12626da6bfcb/header_ratio.jpg?t=1796036390",
+      "url": "https://store.steampowered.com/app/1752080/",
+      "list": "free",
+      "image": "/assets/downloads/steam/1752080.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/header.jpg?t=1796316677",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-02T14:21:11.886Z"
+      "checkedAt": "2026-12-03T17:35:16.465Z"
     },
     {
-      "title": "Red Dead Redemption 2",
-      "price": "-75%",
+      "title": "Steam Deck",
+      "price": "$399.00",
       "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/1174180/",
-      "list": "deals",
-      "image": "/assets/downloads/steam/1174180.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
+      "url": "https://store.steampowered.com/app/1675200/",
+      "list": "free",
+      "image": "/assets/downloads/steam/1675200.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675200/4c51ecfd17183d45c466ad78f5fdb92920e6224d/header.jpg?t=1781214136",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-02T14:21:11.886Z"
+      "checkedAt": "2026-12-03T17:35:16.465Z"
+    },
+    {
+      "title": "Steam Deck",
+      "price": "$399.00",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/1675200/",
+      "list": "free",
+      "image": "/assets/downloads/steam/1675200.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675200/4c51ecfd17183d45c466ad78f5fdb92920e6224d/header.jpg?t=1781214136",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-03T17:35:16.465Z"
+    },
+    {
+      "title": "Steam Machine",
+      "price": "$1049.00",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/4165910/",
+      "list": "free",
+      "image": "/assets/downloads/steam/4165910.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4165910/6e3f2fedcd1e7faa80fe3b5c349a62a73dde5d10/header.jpg?t=1794365408",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-03T17:35:16.465Z"
+    },
+    {
+      "title": "Steam Machine",
+      "price": "$1049.00",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/4165910/",
+      "list": "free",
+      "image": "/assets/downloads/steam/4165910.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4165910/6e3f2fedcd1e7faa80fe3b5c349a62a73dde5d10/header.jpg?t=1794365408",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-03T17:35:16.465Z"
+    },
+    {
+      "title": "Steam Controller",
+      "price": "$99.00",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/4165870/",
+      "list": "free",
+      "image": "/assets/downloads/steam/4165870.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4165870/92216652a0db709183f802117b47323c3a249433/header.jpg?t=1791403210",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-03T17:35:16.465Z"
+    },
+    {
+      "title": "HUNGER - Imperial Edition",
+      "price": "-4%",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/96769/",
+      "list": "free",
+      "image": "/assets/downloads/steam/96769.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/96769/6hosn2e9gobsrklw/011ceca9b6d556eb931d1558f4f10bb284aee4e1/header_ratio.jpg?t=1794248180",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-03T17:35:16.465Z"
+    },
+    {
+      "title": "HUNGER",
+      "price": "-10%",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/1752080/",
+      "list": "deals",
+      "image": "/assets/downloads/steam/1752080.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/header.jpg?t=1796316677",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-03T17:35:16.465Z"
     },
     {
       "title": "Cyberpunk 2077",
@@ -1305,31 +1293,19 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/48a93d6445a67520ea49833c93dae8f2e68fc540/header_alt_assets_9.jpg?t=1794474878",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-02T14:21:11.886Z"
+      "checkedAt": "2026-12-03T17:35:16.465Z"
     },
     {
-      "title": "Warhammer 40,000: Dawn of War IV",
-      "price": "-10%",
+      "title": "Red Dead Redemption 2",
+      "price": "-75%",
       "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/2272360/",
+      "url": "https://store.steampowered.com/app/1174180/",
       "list": "deals",
-      "image": "/assets/downloads/steam/2272360.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796146711",
+      "image": "/assets/downloads/steam/1174180.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-02T14:21:11.886Z"
-    },
-    {
-      "title": "Grand Theft Auto V Enhanced",
-      "price": "-56%",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/3240220/",
-      "list": "deals",
-      "image": "/assets/downloads/steam/3240220.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-02T14:21:11.886Z"
+      "checkedAt": "2026-12-03T17:35:16.465Z"
     },
     {
       "title": "007 First Light",
@@ -1341,7 +1317,43 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1796125511",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-02T14:21:11.886Z"
+      "checkedAt": "2026-12-03T17:35:16.465Z"
+    },
+    {
+      "title": "Cyberpunk 2077: Phantom Liberty",
+      "price": "-40%",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/2138330/",
+      "list": "deals",
+      "image": "/assets/downloads/steam/2138330.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138330/bdbeea292270b8cd9dde1f2044a411624db58657/header.jpg?t=1794474915",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-03T17:35:16.465Z"
+    },
+    {
+      "title": "Grand Theft Auto V Enhanced",
+      "price": "-56%",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/3240220/",
+      "list": "deals",
+      "image": "/assets/downloads/steam/3240220.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-03T17:35:16.465Z"
+    },
+    {
+      "title": "SCRAPSCRAP",
+      "price": "-20%",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/5279840/",
+      "list": "deals",
+      "image": "/assets/downloads/steam/5279840.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/7886a33cfc29a2bddedd92c45a8057affe54044e/header.jpg?t=1796264987",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-03T17:35:16.465Z"
     },
     {
       "title": "Hela: of Mice & Magic",
@@ -1350,118 +1362,106 @@
       "url": "https://store.steampowered.com/app/3161310/",
       "list": "deals",
       "image": "/assets/downloads/steam/3161310.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/868b1938e4540924707c8db978d494322757e28d/header.jpg?t=1796217270",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/868b1938e4540924707c8db978d494322757e28d/header.jpg?t=1796310992",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-02T14:21:11.886Z"
+      "checkedAt": "2026-12-03T17:35:16.465Z"
     },
     {
-      "title": "FINAL FANTASY VII REBIRTH",
-      "price": "-85%",
+      "title": "DRAGON QUEST MONSTERS: The Withered World",
+      "price": "$59.99",
       "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/2909400/",
-      "list": "deals",
-      "image": "/assets/downloads/steam/2909400.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/64a1006a85342c7d3e4b1e1b8e562fee2dc86578/header.jpg?t=1793774936",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-02T14:21:11.886Z"
-    },
-    {
-      "title": "Buy the Dip, Milady",
-      "price": "-10%",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/5382420/",
+      "url": "https://store.steampowered.com/app/3681610/",
       "list": "new",
-      "image": "/assets/downloads/steam/5382420.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5382420/fa48b2f2a9954cfcda611792d4278b7e06b4e619/header.jpg?t=1796220420",
+      "image": "/assets/downloads/steam/3681610.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/54837fa7088e8e51dcb4852f017cd14e3e68e6c3/header.jpg?t=1796317885",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-02T14:21:11.886Z"
+      "checkedAt": "2026-12-03T17:35:16.465Z"
     },
     {
-      "title": "Night Machine",
+      "title": "UnepicTale",
+      "price": "-20%",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/3254800/",
+      "list": "new",
+      "image": "/assets/downloads/steam/3254800.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3254800/e1aff75fe6e0bc68d83710b2439aad7c60aa8b74/header.jpg?t=1796318002",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-03T17:35:16.465Z"
+    },
+    {
+      "title": "Trucker Joe 2",
+      "price": "-20%",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/2818630/",
+      "list": "new",
+      "image": "/assets/downloads/steam/2818630.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2818630/ee410a152919f35284ebafcd51bb5a10fcb4bb8a/header.jpg?t=1796317250",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-03T17:35:16.465Z"
+    },
+    {
+      "title": "PactSworn",
       "price": "-25%",
       "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/2974540/",
+      "url": "https://store.steampowered.com/app/5096860/",
       "list": "new",
-      "image": "/assets/downloads/steam/2974540.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2974540/4103882502a04217391d9726549faed4043d3849/header.jpg?t=1796220844",
+      "image": "/assets/downloads/steam/5096860.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5096860/fbc275d409b6ee7705a48e7eac7f5369974e34c7/header.jpg?t=1796317266",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-02T14:21:11.886Z"
+      "checkedAt": "2026-12-03T17:35:16.465Z"
     },
     {
-      "title": "Request Stop",
+      "title": "Aeterna Lucis",
+      "price": "$24.99",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/2710920/",
+      "list": "new",
+      "image": "/assets/downloads/steam/2710920.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2710920/3ae36b3a33ff9071e57b1af4ed224c8caacadba8/header.jpg?t=1796318358",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-03T17:35:16.465Z"
+    },
+    {
+      "title": "Sweet Space",
       "price": "-10%",
       "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/5364560/",
+      "url": "https://store.steampowered.com/app/5144190/",
       "list": "new",
-      "image": "/assets/downloads/steam/5364560.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5364560/d68b9566bdd67900b80045be76f40d8a7f7fe7e5/header.jpg?t=1796074516",
+      "image": "/assets/downloads/steam/5144190.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5144190/e6be2032d20e80e4733448e4ea722d2fdca2b528/header.jpg?t=1796317172",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-02T14:21:11.886Z"
+      "checkedAt": "2026-12-03T17:35:16.465Z"
     },
     {
-      "title": "Barotrauma - Home & Harbor Expansion",
-      "price": "-10%",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/3714450/",
-      "list": "new",
-      "image": "/assets/downloads/steam/3714450.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3714450/39e330d72bb387d55dbabfff54fb7ee5241382f0/header.jpg?t=1796219297",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-02T14:21:11.886Z"
-    },
-    {
-      "title": "Take the L",
+      "title": "Helios Horizon",
       "price": "-40%",
       "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/3122050/",
+      "url": "https://store.steampowered.com/app/2791780/",
       "list": "new",
-      "image": "/assets/downloads/steam/3122050.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3122050/43bc91280f820ffcdeb347ae29034e6612159886/header.jpg?t=1796219021",
+      "image": "/assets/downloads/steam/2791780.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2791780/c4634e442cc409af97f19c9efe8222d32b236f27/header.jpg?t=1796317162",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-02T14:21:11.886Z"
+      "checkedAt": "2026-12-03T17:35:16.465Z"
     },
     {
-      "title": "Pointaway",
-      "price": "Free",
+      "title": "Last Card",
+      "price": "-20%",
       "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/5407750/",
+      "url": "https://store.steampowered.com/app/5497060/",
       "list": "new",
-      "image": "/assets/downloads/steam/5407750.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5407750/55585ced71a096aa304252688c2a62afd9c67001/header.jpg?t=1796218578",
+      "image": "/assets/downloads/steam/5497060.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5497060/5215d31d7a5e8c1758947921301c2ca8b7a9663f/header.jpg?t=1796317114",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-02T14:21:11.886Z"
-    },
-    {
-      "title": "Pixel Dice Conqueror",
-      "price": "-40%",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/5472950/",
-      "list": "new",
-      "image": "/assets/downloads/steam/5472950.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5472950/9ff0a9c8fad57f8944410fea363b9bb578b43823/header.jpg?t=1796218574",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-02T14:21:11.886Z"
-    },
-    {
-      "title": "Mombo Combo Legacy",
-      "price": "-30%",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/4194840/",
-      "list": "new",
-      "image": "/assets/downloads/steam/4194840.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4194840/05ca91596e77d9db9325b8371ab0f776ee83c408/header.jpg?t=1796218346",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-02T14:21:11.886Z"
+      "checkedAt": "2026-12-03T17:35:16.465Z"
     }
   ],
   "robloxTrending": [
@@ -1819,7 +1819,7 @@
   "codes": [],
   "wordleHistory": [],
   "requestedModules": [
-    "minecraft"
+    "steam"
   ],
   "robloxState": "watchlist-no-public-api",
   "wordleState": "no-answer-republication",
