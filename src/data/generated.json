@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T01:13:18.636Z",
+  "checkedAt": "2026-12-05T02:14:01.585Z",
   "games": {
     "2048": {
       "officialUrl": "https://play2048.co/",
@@ -1185,7 +1185,19 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796418993",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-04T23:42:38.612Z"
+      "checkedAt": "2026-12-05T02:14:01.585Z"
+    },
+    {
+      "title": "Dirt Town",
+      "price": "-20%",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/5275590/",
+      "list": "free",
+      "image": "/assets/downloads/steam/5275590.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-05T02:14:01.585Z"
     },
     {
       "title": "Steam Machine",
@@ -1197,7 +1209,7 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4165910/6e3f2fedcd1e7faa80fe3b5c349a62a73dde5d10/header.jpg?t=1794365408",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-04T23:42:38.612Z"
+      "checkedAt": "2026-12-05T02:14:01.585Z"
     },
     {
       "title": "Steam Machine",
@@ -1209,7 +1221,31 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4165910/6e3f2fedcd1e7faa80fe3b5c349a62a73dde5d10/header.jpg?t=1794365408",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-04T23:42:38.612Z"
+      "checkedAt": "2026-12-05T02:14:01.585Z"
+    },
+    {
+      "title": "Steam Deck",
+      "price": "$399.00",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/1675200/",
+      "list": "free",
+      "image": "/assets/downloads/steam/1675200.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675200/4c51ecfd17183d45c466ad78f5fdb92920e6224d/header.jpg?t=1781214136",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-05T02:14:01.585Z"
+    },
+    {
+      "title": "Steam Deck",
+      "price": "$399.00",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/1675200/",
+      "list": "free",
+      "image": "/assets/downloads/steam/1675200.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675200/4c51ecfd17183d45c466ad78f5fdb92920e6224d/header.jpg?t=1781214136",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-05T02:14:01.585Z"
     },
     {
       "title": "Steam Controller",
@@ -1221,7 +1257,7 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4165870/92216652a0db709183f802117b47323c3a249433/header.jpg?t=1791403210",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-04T23:42:38.612Z"
+      "checkedAt": "2026-12-05T02:14:01.585Z"
     },
     {
       "title": "Steam Frame",
@@ -1233,43 +1269,7 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4165890/866449b5fb3696b4c869e954c1e98d1e19df0721/header.jpg?t=1793923703",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-04T23:42:38.612Z"
-    },
-    {
-      "title": "Steam Frame",
-      "price": "$1059.00",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/4165890/",
-      "list": "free",
-      "image": "/assets/downloads/steam/4165890.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4165890/866449b5fb3696b4c869e954c1e98d1e19df0721/header.jpg?t=1793923703",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-04T23:42:38.612Z"
-    },
-    {
-      "title": "Steam Deck",
-      "price": "$399.00",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/1675200/",
-      "list": "free",
-      "image": "/assets/downloads/steam/1675200.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675200/4c51ecfd17183d45c466ad78f5fdb92920e6224d/header.jpg?t=1781214136",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-04T23:42:38.612Z"
-    },
-    {
-      "title": "Steam Deck",
-      "price": "$399.00",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/1675200/",
-      "list": "free",
-      "image": "/assets/downloads/steam/1675200.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675200/4c51ecfd17183d45c466ad78f5fdb92920e6224d/header.jpg?t=1781214136",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-04T23:42:38.612Z"
+      "checkedAt": "2026-12-05T02:14:01.585Z"
     },
     {
       "title": "Dirt Town",
@@ -1281,19 +1281,7 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-04T23:42:38.612Z"
-    },
-    {
-      "title": "Cyberpunk 2077",
-      "price": "-70%",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/1091500/",
-      "list": "deals",
-      "image": "/assets/downloads/steam/1091500.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/48a93d6445a67520ea49833c93dae8f2e68fc540/header_alt_assets_9.jpg?t=1794474878",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-04T23:42:38.612Z"
+      "checkedAt": "2026-12-05T02:14:01.585Z"
     },
     {
       "title": "Resident Evil Requiem",
@@ -1305,7 +1293,19 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-04T23:42:38.612Z"
+      "checkedAt": "2026-12-05T02:14:01.585Z"
+    },
+    {
+      "title": "Cyberpunk 2077",
+      "price": "-70%",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/1091500/",
+      "list": "deals",
+      "image": "/assets/downloads/steam/1091500.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/48a93d6445a67520ea49833c93dae8f2e68fc540/header_alt_assets_9.jpg?t=1794474878",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-05T02:14:01.585Z"
     },
     {
       "title": "Red Dead Redemption 2",
@@ -1317,19 +1317,7 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-04T23:42:38.612Z"
-    },
-    {
-      "title": "PRAGMATA",
-      "price": "-34%",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/3357650/",
-      "list": "deals",
-      "image": "/assets/downloads/steam/3357650.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-04T23:42:38.612Z"
+      "checkedAt": "2026-12-05T02:14:01.585Z"
     },
     {
       "title": "HUNGER",
@@ -1341,7 +1329,31 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/header.jpg?t=1796336786",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-04T23:42:38.612Z"
+      "checkedAt": "2026-12-05T02:14:01.585Z"
+    },
+    {
+      "title": "PRAGMATA",
+      "price": "-34%",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/3357650/",
+      "list": "deals",
+      "image": "/assets/downloads/steam/3357650.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-05T02:14:01.585Z"
+    },
+    {
+      "title": "Dumpster Gang",
+      "price": "-15%",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/2870790/",
+      "list": "deals",
+      "image": "/assets/downloads/steam/2870790.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/1e0fea89a4a95421f61a597e3ca46ab7708ec3bf/header.jpg?t=1796397053",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-05T02:14:01.585Z"
     },
     {
       "title": "Grand Theft Auto V Enhanced",
@@ -1353,19 +1365,55 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-04T23:42:38.612Z"
+      "checkedAt": "2026-12-05T02:14:01.585Z"
     },
     {
-      "title": "007 First Light",
-      "price": "-50%",
+      "title": "Pink Light",
+      "price": "-20%",
       "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/3768760/",
-      "list": "deals",
-      "image": "/assets/downloads/steam/3768760.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1796125511",
+      "url": "https://store.steampowered.com/app/4071450/",
+      "list": "new",
+      "image": "/assets/downloads/steam/4071450.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071450/ab2c8aa78a0a55c02e6dc5f06985b50f265f7cef/header.jpg?t=1796430217",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-04T23:42:38.612Z"
+      "checkedAt": "2026-12-05T02:14:01.585Z"
+    },
+    {
+      "title": "SnatchDeck",
+      "price": "-25%",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/4357130/",
+      "list": "new",
+      "image": "/assets/downloads/steam/4357130.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4357130/0aa191fadf7ac4d6deaf81c6576de3a84359d23c/header.jpg?t=1796428830",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-05T02:14:01.585Z"
+    },
+    {
+      "title": "Nova 2",
+      "price": "Free",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/5577470/",
+      "list": "new",
+      "image": "/assets/downloads/steam/5577470.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5577470/15c66bd81bc9e204479219124587707d10345381/header.jpg?t=1796428489",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-05T02:14:01.585Z"
+    },
+    {
+      "title": "Puzzle Duel: Animal Gem Battle",
+      "price": "-30%",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/5513230/",
+      "list": "new",
+      "image": "/assets/downloads/steam/5513230.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5513230/14396c6c4538b40f44a50bdeab0d3be6c975d29b/header.jpg?t=1796427310",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-05T02:14:01.585Z"
     },
     {
       "title": "Enforcers Revolt",
@@ -1377,7 +1425,7 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2889940/390e5a4091d3acc1ed5e9f92feefc2ca4ad4029b/header.jpg?t=1796426874",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-04T23:42:38.612Z"
+      "checkedAt": "2026-12-05T02:14:01.585Z"
     },
     {
       "title": "Tidy Up the Christmas Market",
@@ -1389,19 +1437,7 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5224820/4b8bbba858cdb1484aa2ae4b206dfd7cbb2ffa0e/header.jpg?t=1796427106",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-04T23:42:38.612Z"
-    },
-    {
-      "title": "Get Your Cards in a Row",
-      "price": "-20%",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/5577270/",
-      "list": "new",
-      "image": "/assets/downloads/steam/5577270.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5577270/137324d4ce7534558702cea1baa327f767c21974/header.jpg?t=1796424553",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-04T23:42:38.612Z"
+      "checkedAt": "2026-12-05T02:14:01.585Z"
     },
     {
       "title": "Town of Tinysville",
@@ -1413,7 +1449,7 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4264060/392e49219b662ca1f823f826944a101de54dfa1c/header.jpg?t=1796424517",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-04T23:42:38.612Z"
+      "checkedAt": "2026-12-05T02:14:01.585Z"
     },
     {
       "title": "Brownie Clicker",
@@ -1425,43 +1461,7 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518660/43fff0caacd545adcb709c238ae36150378b7511/header.jpg?t=1796427435",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-04T23:42:38.612Z"
-    },
-    {
-      "title": "ASCII Realms",
-      "price": "Free",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/5469630/",
-      "list": "new",
-      "image": "/assets/downloads/steam/5469630.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5469630/405e598466bdb87cd6e98c781681b8d9d442f04f/header.jpg?t=1796423309",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-04T23:42:38.612Z"
-    },
-    {
-      "title": "DEAD TIME",
-      "price": "-30%",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/5176820/",
-      "list": "new",
-      "image": "/assets/downloads/steam/5176820.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5176820/e13ccc70602a20331fbb65ffb6b27a40671058bb/header.jpg?t=1796420639",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-04T23:42:38.612Z"
-    },
-    {
-      "title": "Kitchen Tidy",
-      "price": "-20%",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/5020760/",
-      "list": "new",
-      "image": "/assets/downloads/steam/5020760.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020760/34dad74f1f936ddce163055378f27246822e8637/header.jpg?t=1796418806",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-04T23:42:38.612Z"
+      "checkedAt": "2026-12-05T02:14:01.585Z"
     }
   ],
   "robloxTrending": [
@@ -1819,7 +1819,7 @@
   "codes": [],
   "wordleHistory": [],
   "requestedModules": [
-    "rawg"
+    "steam"
   ],
   "robloxState": "watchlist-no-public-api",
   "wordleState": "no-answer-republication",
