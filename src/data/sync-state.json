@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-11T04:53:22.751Z",
+  "checkedAt": "2026-12-11T05:58:10.464Z",
   "requestedModules": [
-    "steam"
+    "roblox"
   ],
-  "steam": "synced-steam-featuredcategories",
+  "steam": "not-requested",
   "minecraft": "not-requested",
-  "roblox": "not-requested",
+  "roblox": "watchlist-no-public-api",
   "wordle": "not-requested",
   "rawg": "not-requested",
   "blooket": "not-requested",
