@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T01:04:45.077Z",
+  "checkedAt": "2026-12-17T03:41:46.577Z",
   "games": {
     "2048": {
       "officialUrl": "https://play2048.co/",
@@ -1185,7 +1185,7 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4165910/6e3f2fedcd1e7faa80fe3b5c349a62a73dde5d10/header.jpg?t=1794365408",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-16T23:22:33.272Z"
+      "checkedAt": "2026-12-17T03:41:46.577Z"
     },
     {
       "title": "Steam Machine",
@@ -1197,7 +1197,7 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4165910/6e3f2fedcd1e7faa80fe3b5c349a62a73dde5d10/header.jpg?t=1794365408",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-16T23:22:33.272Z"
+      "checkedAt": "2026-12-17T03:41:46.577Z"
     },
     {
       "title": "Steam Frame",
@@ -1209,7 +1209,7 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4165890/866449b5fb3696b4c869e954c1e98d1e19df0721/header.jpg?t=1793923703",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-16T23:22:33.272Z"
+      "checkedAt": "2026-12-17T03:41:46.577Z"
     },
     {
       "title": "Steam Frame",
@@ -1221,7 +1221,7 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4165890/866449b5fb3696b4c869e954c1e98d1e19df0721/header.jpg?t=1793923703",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-16T23:22:33.272Z"
+      "checkedAt": "2026-12-17T03:41:46.577Z"
     },
     {
       "title": "Steam Deck",
@@ -1233,7 +1233,7 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675200/4c51ecfd17183d45c466ad78f5fdb92920e6224d/header.jpg?t=1781214136",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-16T23:22:33.272Z"
+      "checkedAt": "2026-12-17T03:41:46.577Z"
     },
     {
       "title": "Steam Deck",
@@ -1245,7 +1245,7 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675200/4c51ecfd17183d45c466ad78f5fdb92920e6224d/header.jpg?t=1781214136",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-16T23:22:33.272Z"
+      "checkedAt": "2026-12-17T03:41:46.577Z"
     },
     {
       "title": "Defilade",
@@ -1257,31 +1257,19 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/318c61bb0156ded3e25429d95f92d09a50b56f8c/header.jpg?t=1797346593",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-16T23:22:33.272Z"
-    },
-    {
-      "title": "Steam Controller",
-      "price": "$99.00",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/4165870/",
-      "list": "free",
-      "image": "/assets/downloads/steam/4165870.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4165870/92216652a0db709183f802117b47323c3a249433/header.jpg?t=1791403210",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-16T23:22:33.272Z"
+      "checkedAt": "2026-12-17T03:41:46.577Z"
     },
     {
       "title": "Dirt Town",
       "price": "-20%",
       "rating": "Steam listing",
       "url": "https://store.steampowered.com/app/5275590/",
-      "list": "deals",
+      "list": "free",
       "image": "/assets/downloads/steam/5275590.jpg",
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-16T23:22:33.272Z"
+      "checkedAt": "2026-12-17T03:41:46.577Z"
     },
     {
       "title": "Marathon",
@@ -1293,19 +1281,19 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/7d0276cce495f4f3b661c2d61eab2aecd7c5626f/header.jpg?t=1797357696",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-16T23:22:33.272Z"
+      "checkedAt": "2026-12-17T03:41:46.577Z"
     },
     {
-      "title": "Witchfire",
-      "price": "-30%",
+      "title": "Dirt Town",
+      "price": "-20%",
       "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/3156770/",
+      "url": "https://store.steampowered.com/app/5275590/",
       "list": "deals",
-      "image": "/assets/downloads/steam/3156770.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/3e222a764e93b6f5c10d114a8a82d71f221a7cd9/header.jpg?t=1796999425",
+      "image": "/assets/downloads/steam/5275590.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-16T23:22:33.272Z"
+      "checkedAt": "2026-12-17T03:41:46.577Z"
     },
     {
       "title": "Resident Evil Requiem",
@@ -1317,7 +1305,7 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-16T23:22:33.272Z"
+      "checkedAt": "2026-12-17T03:41:46.577Z"
     },
     {
       "title": "ACE COMBAT 8: WINGS OF THEVE",
@@ -1329,7 +1317,7 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1796699261",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-16T23:22:33.272Z"
+      "checkedAt": "2026-12-17T03:41:46.577Z"
     },
     {
       "title": "ARMORED CORE™ VI FIRES OF RUBICON™",
@@ -1341,7 +1329,19 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg?t=1748630736",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-16T23:22:33.272Z"
+      "checkedAt": "2026-12-17T03:41:46.577Z"
+    },
+    {
+      "title": "Sakura no Uta -To Dance Over the Cherry Blossoms-",
+      "price": "-20%",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/4818880/",
+      "list": "deals",
+      "image": "/assets/downloads/steam/4818880.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4818880/a1b16bae84c9daf9edbb37ccd87f1b6fb47a3c0c/header.jpg?t=1797475390",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-17T03:41:46.577Z"
     },
     {
       "title": "Standard Procedures",
@@ -1353,7 +1353,7 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3585490/ee05f7ecf526cd8810f84cb2b8d0953ad66c2875/header.jpg?t=1797271228",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-16T23:22:33.272Z"
+      "checkedAt": "2026-12-17T03:41:46.577Z"
     },
     {
       "title": "Abyssal Lapidary",
@@ -1365,103 +1365,103 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/29a4f4719ab13747f5db9105eadf43fa60b285bc/header.jpg?t=1797241545",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-16T23:22:33.272Z"
+      "checkedAt": "2026-12-17T03:41:46.577Z"
     },
     {
-      "title": "HANGOUT",
-      "price": "Free",
+      "title": "100 PET LOVE",
+      "price": "-40%",
       "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/2613480/",
+      "url": "https://store.steampowered.com/app/5512630/",
       "list": "new",
-      "image": "/assets/downloads/steam/2613480.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2613480/f41b102abbc1fb03f165f5721d8cbb4f9205b1e3/header.jpg?t=1797462369",
+      "image": "/assets/downloads/steam/5512630.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5512630/19617c8c41575faa21d1ab29de46bc84ac457c02/header.jpg?t=1797476780",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-16T23:22:33.272Z"
+      "checkedAt": "2026-12-17T03:41:46.577Z"
     },
     {
-      "title": "Openworld",
-      "price": "$4.99",
+      "title": "My Little Chick",
+      "price": "$5.90",
       "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/5557810/",
+      "url": "https://store.steampowered.com/app/5589190/",
       "list": "new",
-      "image": "/assets/downloads/steam/5557810.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557810/10a46c1232751395520911c72f61c56d4e447686/header.jpg?t=1797452669",
+      "image": "/assets/downloads/steam/5589190.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589190/05d69a13fc4f678731290e894788a5451b88bc38/header.jpg?t=1797476106",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-16T23:22:33.272Z"
+      "checkedAt": "2026-12-17T03:41:46.577Z"
     },
     {
-      "title": "BLOODCAST",
-      "price": "$1.99",
+      "title": "Did You See That?",
+      "price": "-15%",
       "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/5127920/",
+      "url": "https://store.steampowered.com/app/4830110/",
       "list": "new",
-      "image": "/assets/downloads/steam/5127920.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5127920/0400bcd73fb2fca9e6102b681a6ba4e19db876d6/header.jpg?t=1797452592",
+      "image": "/assets/downloads/steam/4830110.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4830110/b1c8ca340456fe16c702f3ea6d0b338064149965/header.jpg?t=1797474261",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-16T23:22:33.272Z"
+      "checkedAt": "2026-12-17T03:41:46.577Z"
     },
     {
-      "title": "Inquisitio",
+      "title": "Kaiju Princess: Super Survivor Showdown",
+      "price": "-10%",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/4234750/",
+      "list": "new",
+      "image": "/assets/downloads/steam/4234750.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4234750/7d95771b1075ed7a38eee9258cdb5e3364c36dad/header.jpg?t=1797474517",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-17T03:41:46.577Z"
+    },
+    {
+      "title": "DragonSword : Awakening - Costume : The Bunny Secretary's Secret",
+      "price": "$7.99",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/5533080/",
+      "list": "new",
+      "image": "/assets/downloads/steam/5533080.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533080/7374b06d60d5f51cb3855c2ea7abbcf89053ce50/header.jpg?t=1797472864",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-17T03:41:46.577Z"
+    },
+    {
+      "title": "DragonSword : Awakening - Costume : The Red Bunny's Misunderstanding",
+      "price": "$7.99",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/5533100/",
+      "list": "new",
+      "image": "/assets/downloads/steam/5533100.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533100/c9c79a71cd590f48286ea076758bcae4c08d6492/header.jpg?t=1797472861",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-17T03:41:46.577Z"
+    },
+    {
+      "title": "DragonSword : Awakening - Costume : Night of the Pink Bunny",
+      "price": "$7.99",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/5533090/",
+      "list": "new",
+      "image": "/assets/downloads/steam/5533090.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533090/28b2417bdae2042d9e15e557f78779e5252a8fa8/header.jpg?t=1797472859",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-17T03:41:46.577Z"
+    },
+    {
+      "title": "红楼梦：林黛玉与北静王",
       "price": "-20%",
       "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/5400270/",
+      "url": "https://store.steampowered.com/app/5470850/",
       "list": "new",
-      "image": "/assets/downloads/steam/5400270.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5400270/9f3118afbfa24c9a72858cbdc5b3ae77a3262ad7/header.jpg?t=1797450819",
+      "image": "/assets/downloads/steam/5470850.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5470850/aaf8fe58a2ac0f9f1bed42af50d6b1f168729cf6/header.jpg?t=1797472845",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-16T23:22:33.272Z"
-    },
-    {
-      "title": "The Hope Incident",
-      "price": "$4.99",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/4870920/",
-      "list": "new",
-      "image": "/assets/downloads/steam/4870920.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4870920/a18a672a071941e3910f62f86ca2bef4cf3e78fc/header.jpg?t=1797450550",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-16T23:22:33.272Z"
-    },
-    {
-      "title": "Lily's Little Dart Game",
-      "price": "$3.99",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/5590040/",
-      "list": "new",
-      "image": "/assets/downloads/steam/5590040.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590040/6f77fc12dfcfd9076f29fc1b3341ea7fe6345bd8/header.jpg?t=1797449367",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-16T23:22:33.272Z"
-    },
-    {
-      "title": "Lily's Little Golf Game",
-      "price": "$3.99",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/5590000/",
-      "list": "new",
-      "image": "/assets/downloads/steam/5590000.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590000/717a1fb987063af97a9e59868a3bc32e5cb6faf8/header.jpg?t=1797449358",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-16T23:22:33.272Z"
-    },
-    {
-      "title": "Multi Miner Madness",
-      "price": "$3.99",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/5589760/",
-      "list": "new",
-      "image": "/assets/downloads/steam/5589760.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589760/b57b5bef4c5b53b0e314b9e34635242a01bea9b3/header.jpg?t=1797449350",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-16T23:22:33.272Z"
+      "checkedAt": "2026-12-17T03:41:46.577Z"
     }
   ],
   "robloxTrending": [
@@ -1819,7 +1819,7 @@
   "codes": [],
   "wordleHistory": [],
   "requestedModules": [
-    "minecraft"
+    "steam"
   ],
   "robloxState": "watchlist-no-public-api",
   "wordleState": "no-answer-republication",
