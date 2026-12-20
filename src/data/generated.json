@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T14:51:12.242Z",
+  "checkedAt": "2026-12-20T16:25:49.908Z",
   "games": {
     "2048": {
       "officialUrl": "https://play2048.co/",
@@ -1185,7 +1185,7 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4165910/6e3f2fedcd1e7faa80fe3b5c349a62a73dde5d10/header.jpg?t=1794365408",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-20T09:47:41.193Z"
+      "checkedAt": "2026-12-20T16:25:49.908Z"
     },
     {
       "title": "Steam Machine",
@@ -1197,31 +1197,7 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4165910/6e3f2fedcd1e7faa80fe3b5c349a62a73dde5d10/header.jpg?t=1794365408",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-20T09:47:41.193Z"
-    },
-    {
-      "title": "Steam Deck",
-      "price": "$399.00",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/1675200/",
-      "list": "free",
-      "image": "/assets/downloads/steam/1675200.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675200/4c51ecfd17183d45c466ad78f5fdb92920e6224d/header.jpg?t=1781214136",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-20T09:47:41.193Z"
-    },
-    {
-      "title": "Steam Deck",
-      "price": "$399.00",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/1675200/",
-      "list": "free",
-      "image": "/assets/downloads/steam/1675200.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675200/4c51ecfd17183d45c466ad78f5fdb92920e6224d/header.jpg?t=1781214136",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-20T09:47:41.193Z"
+      "checkedAt": "2026-12-20T16:25:49.908Z"
     },
     {
       "title": "Steam Frame",
@@ -1233,7 +1209,7 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4165890/866449b5fb3696b4c869e954c1e98d1e19df0721/header.jpg?t=1793923703",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-20T09:47:41.193Z"
+      "checkedAt": "2026-12-20T16:25:49.908Z"
     },
     {
       "title": "Steam Frame",
@@ -1245,7 +1221,43 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4165890/866449b5fb3696b4c869e954c1e98d1e19df0721/header.jpg?t=1793923703",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-20T09:47:41.193Z"
+      "checkedAt": "2026-12-20T16:25:49.908Z"
+    },
+    {
+      "title": "Steam Deck",
+      "price": "$399.00",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/1675200/",
+      "list": "free",
+      "image": "/assets/downloads/steam/1675200.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675200/4c51ecfd17183d45c466ad78f5fdb92920e6224d/header.jpg?t=1781214136",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-20T16:25:49.908Z"
+    },
+    {
+      "title": "Steam Deck",
+      "price": "$399.00",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/1675200/",
+      "list": "free",
+      "image": "/assets/downloads/steam/1675200.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675200/4c51ecfd17183d45c466ad78f5fdb92920e6224d/header.jpg?t=1781214136",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-20T16:25:49.908Z"
+    },
+    {
+      "title": "Baldur's Gate 3",
+      "price": "-35%",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/1086940/",
+      "list": "free",
+      "image": "/assets/downloads/steam/1086940.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-20T16:25:49.908Z"
     },
     {
       "title": "ELDEN RING",
@@ -1257,31 +1269,7 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-20T09:47:41.193Z"
-    },
-    {
-      "title": "Bodycam",
-      "price": "-25%",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/2406770/",
-      "list": "free",
-      "image": "/assets/downloads/steam/2406770.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-20T09:47:41.193Z"
-    },
-    {
-      "title": "ELDEN RING",
-      "price": "-35%",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/1245620/",
-      "list": "deals",
-      "image": "/assets/downloads/steam/1245620.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-20T09:47:41.193Z"
+      "checkedAt": "2026-12-20T16:25:49.908Z"
     },
     {
       "title": "Baldur's Gate 3",
@@ -1293,7 +1281,19 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-20T09:47:41.193Z"
+      "checkedAt": "2026-12-20T16:25:49.908Z"
+    },
+    {
+      "title": "ELDEN RING",
+      "price": "-35%",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/1245620/",
+      "list": "deals",
+      "image": "/assets/downloads/steam/1245620.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-20T16:25:49.908Z"
     },
     {
       "title": "Cyberpunk 2077",
@@ -1305,7 +1305,7 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-20T09:47:41.193Z"
+      "checkedAt": "2026-12-20T16:25:49.908Z"
     },
     {
       "title": "Bodycam",
@@ -1317,7 +1317,7 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-20T09:47:41.193Z"
+      "checkedAt": "2026-12-20T16:25:49.908Z"
     },
     {
       "title": "Red Dead Redemption 2",
@@ -1329,7 +1329,7 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-20T09:47:41.193Z"
+      "checkedAt": "2026-12-20T16:25:49.908Z"
     },
     {
       "title": "Resident Evil Requiem",
@@ -1341,127 +1341,127 @@
       "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1797557257",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-20T09:47:41.193Z"
+      "checkedAt": "2026-12-20T16:25:49.908Z"
     },
     {
-      "title": "ACE COMBAT 8: WINGS OF THEVE",
-      "price": "-30%",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/2288340/",
-      "list": "deals",
-      "image": "/assets/downloads/steam/2288340.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797548492",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-20T09:47:41.193Z"
-    },
-    {
-      "title": "Witchfire",
-      "price": "-30%",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/3156770/",
-      "list": "deals",
-      "image": "/assets/downloads/steam/3156770.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/3e222a764e93b6f5c10d114a8a82d71f221a7cd9/header.jpg?t=1796999425",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-20T09:47:41.193Z"
-    },
-    {
-      "title": "Crownibble",
-      "price": "Free",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/5676100/",
-      "list": "new",
-      "image": "/assets/downloads/steam/5676100.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5676100/61bd2e13c7cd62e83cd528990d98edec5def10cd/header.jpg?t=1797758373",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-20T09:47:41.193Z"
-    },
-    {
-      "title": "Plug the strip",
-      "price": "-10%",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/5672410/",
-      "list": "new",
-      "image": "/assets/downloads/steam/5672410.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672410/1b7f1f061266004ca4e59065467c3a25cee451fe/header.jpg?t=1797753803",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-20T09:47:41.193Z"
-    },
-    {
-      "title": "Folding to you",
-      "price": "-10%",
-      "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/5687000/",
-      "list": "new",
-      "image": "/assets/downloads/steam/5687000.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5687000/5a0d76a509b190f61ca9e0aaff83f9ea0cfe4fca/header.jpg?t=1797752041",
-      "history": [],
-      "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-20T09:47:41.193Z"
-    },
-    {
-      "title": "Everlamp",
+      "title": "Queen's Domain",
       "price": "-20%",
       "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/5482030/",
-      "list": "new",
-      "image": "/assets/downloads/steam/5482030.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482030/d023812e2de1a59c51b38b9d212f6b8334a58c39/header.jpg?t=1797742645",
+      "url": "https://store.steampowered.com/app/1799840/",
+      "list": "deals",
+      "image": "/assets/downloads/steam/1799840.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/1a209734951f53b019ec9fa03f835def14f2a968/header.jpg?t=1797529311",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-20T09:47:41.193Z"
+      "checkedAt": "2026-12-20T16:25:49.908Z"
     },
     {
-      "title": "Gunshot Arcade",
-      "price": "$4.99",
+      "title": "Enshrouded",
+      "price": "-20%",
       "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/4652050/",
-      "list": "new",
-      "image": "/assets/downloads/steam/4652050.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4652050/adfd849b27468a4535c4c74568011e527bbada64/header.jpg?t=1797733493",
+      "url": "https://store.steampowered.com/app/1203620/",
+      "list": "deals",
+      "image": "/assets/downloads/steam/1203620.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/731368301f231d622bd0b1e34afd2afcd86a1dcf/header.jpg?t=1797346238",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-20T09:47:41.193Z"
+      "checkedAt": "2026-12-20T16:25:49.908Z"
     },
     {
-      "title": "StarBurst Incremental",
+      "title": "SpaceRabbit",
+      "price": "-10%",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/4148090/",
+      "list": "new",
+      "image": "/assets/downloads/steam/4148090.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4148090/67b3600a3c4d6b09a755a8868284b8f3f77d8d8b/header.jpg?t=1797778839",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-20T16:25:49.908Z"
+    },
+    {
+      "title": "슬롯 포지 (Slot Forge)",
+      "price": "$2.99",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/5771400/",
+      "list": "new",
+      "image": "/assets/downloads/steam/5771400.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5771400/4f07f5ddda0bd691da4e17412dbfe798941f30e4/header.jpg?t=1797768619",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-20T16:25:49.908Z"
+    },
+    {
+      "title": "Window Engine",
+      "price": "-20%",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/5673250/",
+      "list": "new",
+      "image": "/assets/downloads/steam/5673250.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673250/3a58c1f944ae8395ff4ef2355dc9433f2fb30577/header.jpg?t=1797768273",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-20T16:25:49.908Z"
+    },
+    {
+      "title": "1,000,000 Zombies",
       "price": "-15%",
       "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/5666520/",
+      "url": "https://store.steampowered.com/app/5673600/",
       "list": "new",
-      "image": "/assets/downloads/steam/5666520.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5666520/96fe35189830986da54e9543dceff2bd291e5836/header.jpg?t=1797727778",
+      "image": "/assets/downloads/steam/5673600.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673600/3f28503a791045cd92b281936d8f2cd3ed5f4976/header.jpg?t=1797772916",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-20T09:47:41.193Z"
+      "checkedAt": "2026-12-20T16:25:49.908Z"
     },
     {
-      "title": "PieceMonsters",
-      "price": "-40%",
+      "title": "小马",
+      "price": "Free",
       "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/4630030/",
+      "url": "https://store.steampowered.com/app/5634320/",
       "list": "new",
-      "image": "/assets/downloads/steam/4630030.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4630030/27249b9efaeeae74ff7f691d38b5dcec784c3126/header.jpg?t=1797726995",
+      "image": "/assets/downloads/steam/5634320.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5634320/00ff7777687d30d8ca3249191be5b338a16b5733/header.jpg?t=1797764418",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-20T09:47:41.193Z"
+      "checkedAt": "2026-12-20T16:25:49.908Z"
     },
     {
-      "title": "Tavern Game Night",
-      "price": "$7.99",
+      "title": "Puzzle Realms",
+      "price": "$1.99",
       "rating": "Steam listing",
-      "url": "https://store.steampowered.com/app/5071850/",
+      "url": "https://store.steampowered.com/app/5404700/",
       "list": "new",
-      "image": "/assets/downloads/steam/5071850.jpg",
-      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5071850/16298b141f661d000586df06c003210c23f1aaa3/header.jpg?t=1797719720",
+      "image": "/assets/downloads/steam/5404700.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5404700/97f9617a5aa3c813b82db5b120ef0a7aea48acec/header.jpg?t=1797762954",
       "history": [],
       "source": "Steam Store featuredcategories",
-      "checkedAt": "2026-12-20T09:47:41.193Z"
+      "checkedAt": "2026-12-20T16:25:49.908Z"
+    },
+    {
+      "title": "Pixel Pushers",
+      "price": "-10%",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/5608760/",
+      "list": "new",
+      "image": "/assets/downloads/steam/5608760.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5608760/8ee99be1a2e5be27821b17c6832d4c6e0aa27026/header.jpg?t=1797759580",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-20T16:25:49.908Z"
+    },
+    {
+      "title": "Mutant Alley 3",
+      "price": "$9.99",
+      "rating": "Steam listing",
+      "url": "https://store.steampowered.com/app/5654500/",
+      "list": "new",
+      "image": "/assets/downloads/steam/5654500.jpg",
+      "remoteImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5654500/62b4b7910dc7b9101bf4b71b372516454f776cd7/header.jpg?t=1797759166",
+      "history": [],
+      "source": "Steam Store featuredcategories",
+      "checkedAt": "2026-12-20T16:25:49.908Z"
     }
   ],
   "robloxTrending": [
@@ -1819,7 +1819,7 @@
   "codes": [],
   "wordleHistory": [],
   "requestedModules": [
-    "minecraft"
+    "steam"
   ],
   "robloxState": "watchlist-no-public-api",
   "wordleState": "no-answer-republication",
