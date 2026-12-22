@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T23:37:52.997Z",
+  "checkedAt": "2026-12-22T00:57:04.963Z",
   "games": {
     "2048": {
       "officialUrl": "https://play2048.co/",
@@ -1819,13 +1819,13 @@
   "codes": [],
   "wordleHistory": [],
   "requestedModules": [
-    "minecraft"
+    "rawg"
   ],
   "robloxState": "watchlist-no-public-api",
   "wordleState": "no-answer-republication",
   "wordleNote": "Daily answer is not republished unless a verified licensed source is configured.",
   "rawgMetadata": {
-    "checkedAt": "2026-12-21T23:29:34.643Z",
+    "checkedAt": "2026-12-22T00:57:04.963Z",
     "source": "RAWG API key not configured",
     "games": []
   },
