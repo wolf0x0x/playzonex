@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T21:14:22.435Z",
+  "checkedAt": "2026-12-25T21:16:23.713Z",
   "games": {
     "2048": {
       "officialUrl": "https://play2048.co/",
@@ -1819,7 +1819,7 @@
   "codes": [],
   "wordleHistory": [],
   "requestedModules": [
-    "minecraft"
+    "wordle"
   ],
   "robloxState": "watchlist-no-public-api",
   "wordleState": "no-answer-republication",
