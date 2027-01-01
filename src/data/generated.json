@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T19:11:28.846Z",
+  "checkedAt": "2027-01-01T19:51:05.054Z",
   "games": {
     "2048": {
       "officialUrl": "https://play2048.co/",
@@ -1090,43 +1090,43 @@
       "players": "Unavailable",
       "status": "expired",
       "source": "mcsrvstat.us",
-      "checkedAt": "2027-01-01T12:09:28.164Z"
+      "checkedAt": "2027-01-01T19:51:05.054Z"
     },
     {
       "name": "Complex Gaming",
       "address": "hub.mc-complex.com",
       "version": "1.7.2-26.4.1",
-      "players": "1,342 / 3,000",
+      "players": "2,108 / 3,000",
       "status": "active",
       "source": "mcsrvstat.us",
-      "checkedAt": "2027-01-01T12:09:28.164Z"
+      "checkedAt": "2027-01-01T19:51:05.054Z"
     },
     {
       "name": "Purple Prison",
       "address": "purpleprison.net",
-      "version": "26.3",
-      "players": "101 / 1,000",
+      "version": "PurplePaper 26.3",
+      "players": "134 / 1,000",
       "status": "active",
       "source": "mcsrvstat.us",
-      "checkedAt": "2027-01-01T12:09:28.164Z"
+      "checkedAt": "2027-01-01T19:51:05.054Z"
     },
     {
       "name": "OPBlocks",
       "address": "hub.opblocks.com",
       "version": "1.7.2-26.4.1",
-      "players": "2,847 / 3,000",
+      "players": "4,660 / 5,000",
       "status": "active",
       "source": "mcsrvstat.us",
-      "checkedAt": "2027-01-01T12:09:28.164Z"
+      "checkedAt": "2027-01-01T19:51:05.054Z"
     },
     {
       "name": "MineSuperior",
       "address": "hub.mcs.gg",
       "version": "1.7.2-26.4.1",
-      "players": "253 / 2,500",
+      "players": "248 / 2,500",
       "status": "active",
       "source": "mcsrvstat.us",
-      "checkedAt": "2027-01-01T12:09:28.164Z"
+      "checkedAt": "2027-01-01T19:51:05.054Z"
     },
     {
       "name": "TheArchon",
@@ -1135,16 +1135,16 @@
       "players": "Unavailable",
       "status": "expired",
       "source": "mcsrvstat.us",
-      "checkedAt": "2027-01-01T12:09:28.164Z"
+      "checkedAt": "2027-01-01T19:51:05.054Z"
     },
     {
       "name": "ManaCube",
       "address": "play.manacube.com",
       "version": "1.7.2-26.4.1",
-      "players": "1,072 / 3,500",
+      "players": "1,267 / 3,500",
       "status": "active",
       "source": "mcsrvstat.us",
-      "checkedAt": "2027-01-01T12:09:28.164Z"
+      "checkedAt": "2027-01-01T19:51:05.054Z"
     },
     {
       "name": "Pixelmon Realms",
@@ -1153,25 +1153,25 @@
       "players": "0 / 0",
       "status": "active",
       "source": "mcsrvstat.us",
-      "checkedAt": "2027-01-01T12:09:28.164Z"
+      "checkedAt": "2027-01-01T19:51:05.054Z"
     },
     {
       "name": "CubeCraft",
       "address": "play.cubecraft.net",
       "version": "We support: 1.20-1.26.4",
-      "players": "600 / 5,000",
+      "players": "1,336 / 5,000",
       "status": "active",
       "source": "mcsrvstat.us",
-      "checkedAt": "2027-01-01T12:09:28.164Z"
+      "checkedAt": "2027-01-01T19:51:05.054Z"
     },
     {
       "name": "Mineplex",
       "address": "us.mineplex.com",
       "version": "1.8.9 / 26.3 / 26.4 / 26.4.1",
-      "players": "76 / 77",
+      "players": "309 / 310",
       "status": "active",
       "source": "mcsrvstat.us",
-      "checkedAt": "2027-01-01T12:09:28.164Z"
+      "checkedAt": "2027-01-01T19:51:05.054Z"
     }
   ],
   "steamDeals": [
@@ -1819,7 +1819,7 @@
   "codes": [],
   "wordleHistory": [],
   "requestedModules": [
-    "steam"
+    "minecraft"
   ],
   "robloxState": "watchlist-no-public-api",
   "wordleState": "no-answer-republication",
